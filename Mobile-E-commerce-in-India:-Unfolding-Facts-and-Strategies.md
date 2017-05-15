@@ -1,2 +1,0 @@
-![](https://www.mobicommerce.net/wp-content/uploads/2017/05/Mobile-e-commerce-in-india-facts-and-strategies.jpg)
-Here are a few ways to supercharge your Mobile E-Commerce with Facts and Strategies in India...[http://bit.ly/2r81PwG](http://bit.ly/2r81PwG)
